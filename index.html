@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171411">
+  <title>My Study Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard">
+        <span class="brand-mark">✦</span>
+        <span><strong>My Study Space</strong><small>YOUR LEARNING SANCTUARY</small></span>
+      </a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav">
+        <button class="nav-link active" data-page="dashboard"><span>⌂</span> Dashboard</button>
+        <button class="nav-link" data-page="subjects"><span>▤</span> My Subjects</button>
+        <button class="nav-link" data-page="notes"><span>✎</span> My Notes</button>
+        <button class="nav-link" data-page="timetable"><span>▦</span> Timetable</button>
+        <button class="nav-link" data-page="tasks"><span>☑</span> Tasks & Assignments</button>
+        <button class="nav-link" data-page="exams"><span>◷</span> Exam Planner</button>
+        <button class="nav-link" data-page="flashcards"><span>▣</span> Flashcards</button>
+        <button class="nav-link" data-page="focus"><span>◉</span> Focus Room</button>
+        <button class="nav-link" data-page="progress"><span>↗</span> My Progress</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="quote-card"><span>✧ A NOTE TO SELF</span><p>“Small steps every day lead to beautiful destinations.”</p></div>
+        <button class="nav-link" data-page="settings"><span>⚙</span> Settings & Backup</button>
+        <div class="local-status"><i></i> Saved on this device</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">MY STUDY SPACE <span>/</span> <b id="pageName">DASHBOARD</b></div>
+        <div class="top-actions"><span class="today-label" id="todayLabel"></span><button class="icon-btn" id="themeToggle" title="Toggle theme">☼</button></div>
+      </header>
+      <div class="content" id="content"></div>
+      <footer>Made for your learning journey <span>✦</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true">
+      <div class="modal-head"><h2 id="modalTitle">Add item</h2><button class="icon-btn" id="modalClose" aria-label="Close">×</button></div>
+      <form id="modalForm"><div id="modalFields"></div><div class="modal-actions"><button type="button" class="btn btn-quiet" id="modalCancel">Cancel</button><button class="btn btn-primary" type="submit">Save</button></div></form>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
